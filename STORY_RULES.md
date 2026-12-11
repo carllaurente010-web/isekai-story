@@ -98,4 +98,4 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Does Akuma's strength remain earned and consistent?
 - Are travel, time, possessions, bounty, and relationships consistent?
 - Does the chapter move the story forward without rushing?
-- Is all chapter content still in the single `index.html`?
+- Is chapter content stored in its own fragment under `chapters/` and registered in `js/app.js`?
