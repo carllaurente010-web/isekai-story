@@ -6,7 +6,8 @@ const CHAPTERS = [
   { id: 3, title: "The Harbor After the Storm", nav: "Shells Town", file: "chapters/chapter-03.html" },
   { id: 4, title: "A Light Beyond the Squall", nav: "Gullstone", file: "chapters/chapter-04.html" },
   { id: 5, title: "The Town That Held Its Breath", nav: "Orange Town", file: "chapters/chapter-05.html" },
-  { id: 6, title: "The Boy Beneath the Straw Hat", nav: "First Meeting", file: "chapters/chapter-06.html" }
+  { id: 6, title: "The Boy Beneath the Straw Hat", nav: "First Meeting", file: "chapters/chapter-06.html" },
+  { id: 7, title: "The Boy Who Told the Sea Lies", nav: "Syrup Village", file: "chapters/chapter-07.html" }
 ];
 
 async function loadChapters() {
