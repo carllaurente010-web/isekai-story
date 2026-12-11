@@ -67,7 +67,16 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Akuma remains independent, bounty ฿0, with the Daybreak, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
 - New contacts: Monkey D. Luffy, Roronoa Zoro, and Nami. Supplies remain basic food and provisions.
 
-## 9. Website and file structure — IMPORTANT
+## 9. Current continuity at the end of Chapter 7
+- Akuma sailed the Daybreak to the Syrup Village coast after leaving Orange Town.
+- The Daybreak's sail line was damaged during arrival; Akuma repaired it with spare rope and dry planks provided by a local fisherman.
+- Akuma met Usopp and his three young friends on the coast. Usopp introduced himself as a great marksman and captain, using exaggerated stories, but showed genuine care by helping a local fisherman recover his drifting boat.
+- Usopp told Akuma about Kaya, who lives in the hilltop mansion. Akuma has not met Kaya or entered the mansion.
+- Akuma spotted Luffy, Zoro, and Nami arriving in the region. They have not yet met Usopp in this chapter. Preserve Luffy's canon introduction to Usopp and the Syrup Village events.
+- Akuma remains independent, bounty ฿0, with the Daybreak, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
+- New contacts: Usopp, Usopp's young friends, and a local fisherman. Supplies: replacement rope, dry planks, and basic provisions.
+
+## 10. Website and file structure — IMPORTANT
 - Keep the project separated into editable files. Do not put all chapters, styles, and scripts back into one large HTML file.
 - `index.html` is the small page shell. It loads the shared stylesheet and JavaScript app.
 - `css/styles.css` contains all shared visual styles.
@@ -77,14 +86,14 @@ These rules govern every future chapter, update, and story decision. Read this f
 - New chapters should be added as new chapter fragment files, then registered in the `CHAPTERS` list in `js/app.js`.
 - Keep the chapter content as HTML fragments. Do not create a separate full website for each chapter.
 
-## 10. UI and interaction rules
+## 11. UI and interaction rules
 - Keep a mobile-friendly chapter tab bar generated from the `CHAPTERS` list.
 - Keep chapter section IDs synchronized with the chapter manifest.
 - UI effects should stay lightweight, readable, and performant on lower-end phones. Respect `prefers-reduced-motion`.
 - Keep chapter choice buttons and local saving functional. Do not break or overwrite existing saved-choice keys.
 - Chapter fragments are loaded with browser `fetch()`; run the site through Vercel or a local web server. Opening `index.html` directly with a `file://` URL will not load the fragments.
 
-## 11. Workflow before every update
+## 12. Workflow before every update
 1. Read this file and fetch the latest `index.html`, `js/app.js`, relevant chapter fragments, and `css/styles.css` before editing.
 2. Review existing chapters and status panels to avoid duplicates or continuity errors.
 3. Add the next chapter as a new file in `chapters/` and register it in `CHAPTERS` in `js/app.js`.
@@ -92,7 +101,7 @@ These rules govern every future chapter, update, and story decision. Read this f
 5. Commit the changes to the repository's `main` branch.
 6. Check the Vercel deployment and report honestly whether it is building or ready.
 
-## 12. Chapter quality checklist
+## 13. Chapter quality checklist
 - Does the chapter continue from the exact previous ending?
 - Are canon events and recruitment order respected?
 - Does Akuma's strength remain earned and consistent?
