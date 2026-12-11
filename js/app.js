@@ -9,7 +9,8 @@ const CHAPTERS = [
   { id: 6, title: "The Boy Beneath the Straw Hat", nav: "First Meeting", file: "chapters/chapter-06.html" },
   { id: 7, title: "The Boy Who Told the Sea Lies", nav: "Syrup Village", file: "chapters/chapter-07.html" },
   { id: 8, title: "The Captain Who Believed Every Story", nav: "The Meeting", file: "chapters/chapter-08.html" },
-  { id: 9, title: "The Mansion Behind the Quiet Garden", nav: "Kaya’s Mansion", file: "chapters/chapter-09.html" }
+  { id: 9, title: "The Mansion Behind the Quiet Garden", nav: "Kaya’s Mansion", file: "chapters/chapter-09.html" },
+  { id: 10, title: "The Warning Nobody Wanted", nav: "The Warning", file: "chapters/chapter-10.html" }
 ];
 
 async function loadChapters() {
