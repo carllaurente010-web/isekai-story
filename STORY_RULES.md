@@ -1,0 +1,68 @@
+# ONE PIECE: THE SECOND SUN — Story Rules & Continuity Bible
+
+These rules govern every future chapter, update, and story decision. Read this file before writing or changing story content.
+
+## 1. Core premise
+- This is a long-form One Piece fan adventure planned for 1,000 chapters.
+- Akuma is an original character who exists inside the established One Piece world alongside canon characters, pirates, Marines, islands, and events.
+- Keep the story engaging, coherent, character-driven, and clean. Avoid filler, repetitive scenes, rushed developments, and power fantasy shortcuts.
+- Use original prose and dialogue. Do not copy passages or dialogue from the manga or anime.
+
+## 2. Canon characters and recruitment
+- Start at the beginning of Luffy's journey in the East Blue.
+- Luffy must recruit every Straw Hat naturally, in the recognizable canon sequence, with proper introductions, motivations, arcs, and recruitment moments.
+- Never spawn the whole Straw Hat crew together or skip a recruitment.
+- Canon characters should retain recognizable personalities, goals, relationships, and important story milestones.
+- Akuma's presence may add new interactions and side plots, but must not casually erase or replace major canon events.
+- Keep Akuma's route distinct when needed so Luffy's journey can unfold naturally. Their paths should cross at believable times.
+
+## 3. Akuma's starting point and progression
+- Akuma begins as an unknown independent swordsman in the East Blue.
+- At the start he has no crew, no bounty, no Devil Fruit power, and no confirmed Haki.
+- His starting weapon is a blackened nodachi. His swordsmanship begins at a basic level.
+- He earned his small sailing boat, the Daybreak, through work at Dawn Island's shipyard.
+- Tessa, a shipwright from Dawn Island, is an early ally.
+- Akuma's future role aboard the Straw Hats is Vanguard. This is an additional role, not a replacement for any existing crew role. It includes scouting dangerous places, handling enemy commanders, protecting the crew, infiltration, and operating independently during large battles.
+- Akuma must earn every improvement through training, experience, choices, and consequences. No sudden unexplained power-ups, free legendary gear, or instant mastery.
+- Bounty, reputation, allies, enemies, skills, Haki, and any Devil Fruit developments must progress gradually and be justified by events. Do not assign a bounty just because a chapter ends.
+
+## 4. Story structure and pacing
+- Maintain chronological continuity across chapters, locations, travel time, injuries, possessions, relationships, promises, and world events.
+- Give characters meaningful dialogue and distinct voices. Avoid making everyone speak the same way.
+- Use a balance of adventure, humor, emotion, exploration, mystery, action, and quieter character moments.
+- Fights must have clear stakes and believable outcomes. Akuma should not win every encounter.
+- Choices should matter where the story interface offers them, but choices must not break essential canon recruitment milestones.
+- Track unresolved plot threads and pay them off later.
+
+## 5. Current continuity at the end of Chapter 2
+- Akuma has left the shipyard with the Daybreak, a small sailing boat he earned from Tessa.
+- Affiliation: Independent. Bounty: ฿0, not wanted.
+- Weapon: blackened nodachi. Combat: basic swordsmanship.
+- Devil Fruit: none confirmed. Haki: none awakened or confirmed.
+- Tessa is an ally on Dawn Island.
+- Akuma's next step is sailing into the East Blue.
+- At roughly the same time, Luffy's journey has reached Shells Town, where he meets Koby and Zoro. Preserve Luffy's natural recruitment of Zoro.
+
+## 6. Website and file rules — IMPORTANT
+- All story chapters must remain inside ONE file: `index.html`.
+- Never create separate chapter HTML files, chapter folders, or one-file-per-chapter pages.
+- Add each new chapter to the existing `index.html`, in chronological order, without deleting or rewriting earlier chapters unless explicitly asked.
+- Keep the existing mobile-friendly design and working chapter navigation/choice behavior.
+- Update chapter labels and navigation carefully when adding chapters.
+- This `STORY_RULES.md` file is only the continuity reference. It does not contain chapters; all actual chapter content stays in `index.html`.
+
+## 7. Workflow before every update
+1. Read this file and fetch the latest `index.html` from the repository before editing.
+2. Review existing chapters and status panels to avoid duplicates or continuity errors.
+3. Append the next chapter to the same `index.html`; preserve all previous chapters.
+4. Update the story status and chapter navigation when appropriate.
+5. Commit the changes to the repository's `main` branch.
+6. Check the Vercel deployment and report honestly whether it is building or ready.
+
+## 8. Chapter quality checklist
+- Does the chapter continue from the exact previous ending?
+- Are canon events and recruitment order respected?
+- Does Akuma's strength remain earned and consistent?
+- Are travel, time, possessions, bounty, and relationships consistent?
+- Does the chapter move the story forward without rushing?
+- Is all chapter content still in the single `index.html`?
