@@ -72,9 +72,18 @@ These rules govern every future chapter, update, and story decision. Read this f
 - The Daybreak's sail line was damaged during arrival; Akuma repaired it with spare rope and dry planks provided by a local fisherman.
 - Akuma met Usopp and his three young friends on the coast. Usopp introduced himself as a great marksman and captain, using exaggerated stories, but showed genuine care by helping a local fisherman recover his drifting boat.
 - Usopp told Akuma about Kaya, who lives in the hilltop mansion. Akuma has not met Kaya or entered the mansion.
-- Akuma spotted Luffy, Zoro, and Nami arriving in the region. They have not yet met Usopp in this chapter. Preserve Luffy's canon introduction to Usopp and the Syrup Village events.
+- Akuma spotted Luffy, Zoro, and Nami arriving in the region. They had not yet met Usopp by the end of Chapter 7.
 - Akuma remains independent, bounty ฿0, with the Daybreak, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
 - New contacts: Usopp, Usopp's young friends, and a local fisherman. Supplies: replacement rope, dry planks, and basic provisions.
+
+## 10. Current continuity at the end of Chapter 8
+- Luffy, Zoro, and Nami have now met Usopp on the Syrup Village coast. Luffy enthusiastically accepts Usopp's exaggerated captain stories; Zoro remains skeptical and Nami practical.
+- Usopp tells them about Kaya and his visits to the hilltop mansion. He has not yet joined the Straw Hats, and his courage and role in the coming conflict must develop naturally.
+- Akuma is present for the meeting and truthfully confirms that he and Luffy met in Orange Town. He does not take credit for Luffy's actions or attempt to lead the group.
+- Akuma notices a well-dressed, courteous butler near the coast. The man has not identified himself, and Akuma does not know his intentions. Keep the household mystery unresolved.
+- Preserve the Syrup Village canon conflict and Usopp's central role. Do not let Akuma expose or defeat the main antagonist before the canon events unfold.
+- Akuma remains independent, bounty ฿0, with the Daybreak secured at the coast, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
+- New contacts: Luffy, Zoro, Nami, Usopp, and Usopp's three young friends. Supplies remain replacement rope, dry planks, and basic provisions.
 
 ## 10. Website and file structure — IMPORTANT
 - Keep the project separated into editable files. Do not put all chapters, styles, and scripts back into one large HTML file.
