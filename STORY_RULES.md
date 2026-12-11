@@ -85,6 +85,14 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Akuma remains independent, bounty ฿0, with the Daybreak secured at the coast, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
 - New contacts: Luffy, Zoro, Nami, Usopp, and Usopp's three young friends. Supplies remain replacement rope, dry planks, and basic provisions.
 
+## 10. Current continuity at the end of Chapter 9
+- Luffy, Zoro, Nami, Usopp, and Akuma walked to Kaya's hilltop mansion. Kaya greeted them warmly and heard about their travels and dreams.
+- The butler identified himself as Klahadore and ended the visit, insisting Kaya needed rest. His behavior was controlled and polite; Akuma noticed Usopp becoming tense but has no proof of wrongdoing.
+- Akuma has not investigated the mansion, accused Klahadore, or uncovered the household's secret. Preserve the reveal and the central Syrup Village conflict for the coming chapters.
+- Usopp's friendship with Kaya and his concern for her remain important. He has not joined the Straw Hats yet. Keep Luffy's recruitment of Usopp natural and tied to the arc's events.
+- Akuma remains independent, bounty ฿0, with the Daybreak secured at Syrup Village coast, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
+- New contacts: Kaya and Klahadore. Existing contacts remain Luffy, Zoro, Nami, Usopp, Usopp's three young friends, and the local fisherman. Supplies remain replacement rope, dry planks, and basic provisions.
+
 ## 10. Website and file structure — IMPORTANT
 - Keep the project separated into editable files. Do not put all chapters, styles, and scripts back into one large HTML file.
 - `index.html` is the small page shell. It loads the shared stylesheet and JavaScript app.
