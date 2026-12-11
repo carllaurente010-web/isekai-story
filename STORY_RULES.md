@@ -41,9 +41,16 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Devil Fruit: none confirmed. Haki: none awakened or confirmed.
 - Tessa is an ally on Dawn Island.
 - Akuma's next step is sailing into the East Blue.
-- At roughly the same time, Luffy's journey has reached Shells Town, where he meets Koby and Zoro. Preserve Luffy's natural recruitment of Zoro.
+- Luffy and Zoro have left Shells Town together after the Morgan incident. Preserve Luffy's natural recruitment of Zoro.
 
-## 6. Website and file rules — IMPORTANT
+## 6. Current continuity at the end of Chapter 4
+- Akuma sailed from Shells Town to Gullstone Key during a storm.
+- He helped lighthouse keeper Orin restore the lighthouse lamp and received replacement rope for the Daybreak.
+- Akuma learned that Luffy and Zoro were heading toward Orange Town. Akuma is approaching the region by a separate route and has not met them yet.
+- Akuma remains independent, with ฿0 bounty, a blackened nodachi, basic swordsmanship, no confirmed Devil Fruit or Haki, and the Daybreak.
+- Chapter 4 offers the player a choice for Akuma's next move. The saved choice is stored locally under `secondSunChapter4Choice`.
+
+## 7. Website and file rules — IMPORTANT
 - All story chapters must remain inside ONE file: `index.html`.
 - Never create separate chapter HTML files, chapter folders, or one-file-per-chapter pages.
 - Add each new chapter to the existing `index.html`, in chronological order, without deleting or rewriting earlier chapters unless explicitly asked.
@@ -51,7 +58,13 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Update chapter labels and navigation carefully when adding chapters.
 - This `STORY_RULES.md` file is only the continuity reference. It does not contain chapters; all actual chapter content stays in `index.html`.
 
-## 7. Workflow before every update
+## 8. UI and interaction rules
+- Keep a mobile-friendly chapter tab bar that links to every chapter section in the single `index.html`.
+- Add a new chapter tab whenever a chapter is added, and keep tab labels and section IDs synchronized.
+- UI effects should stay lightweight, readable, and performant on lower-end phones. Respect `prefers-reduced-motion`.
+- Keep chapter choice buttons and local saving functional. Do not break or overwrite existing saved-choice keys.
+
+## 9. Workflow before every update
 1. Read this file and fetch the latest `index.html` from the repository before editing.
 2. Review existing chapters and status panels to avoid duplicates or continuity errors.
 3. Append the next chapter to the same `index.html`; preserve all previous chapters.
@@ -59,7 +72,7 @@ These rules govern every future chapter, update, and story decision. Read this f
 5. Commit the changes to the repository's `main` branch.
 6. Check the Vercel deployment and report honestly whether it is building or ready.
 
-## 8. Chapter quality checklist
+## 10. Chapter quality checklist
 - Does the chapter continue from the exact previous ending?
 - Are canon events and recruitment order respected?
 - Does Akuma's strength remain earned and consistent?
