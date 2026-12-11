@@ -59,7 +59,15 @@ These rules govern every future chapter, update, and story decision. Read this f
 - New contacts: several unnamed Orange Town residents and a dockworker. Supplies: food. The Daybreak was checked and secured.
 - Chapter 5 assumes the direct-route option because the player did not provide a saved Chapter 4 choice in chat. Future chapters should use the user's actual choices when provided.
 
-## 8. Website and file rules — IMPORTANT
+## 8. Current continuity at the end of Chapter 6
+- Akuma met Luffy and Zoro in Orange Town after the town began recovering. Nami was traveling with them for practical reasons, but has not yet made a lasting crew commitment.
+- Akuma truthfully described helping residents evacuate; he did not claim credit for defeating Buggy.
+- Luffy invited Akuma to sail with them. Akuma declined for now, saying he wants to discover what kind of captain he can become. Luffy accepted without pressure.
+- Luffy, Zoro, and Nami departed Orange Town together toward the route leading to Syrup Village. Preserve Nami's canon gradual trust and eventual Arlong Park resolution; do not treat her as a fully committed Straw Hat yet.
+- Akuma remains independent, bounty ฿0, with the Daybreak, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
+- New contacts: Monkey D. Luffy, Roronoa Zoro, and Nami. Supplies remain basic food and provisions.
+
+## 9. Website and file rules — IMPORTANT
 - All story chapters must remain inside ONE file: `index.html`.
 - Never create separate chapter HTML files, chapter folders, or one-file-per-chapter pages.
 - Add each new chapter to the existing `index.html`, in chronological order, without deleting or rewriting earlier chapters unless explicitly asked.
@@ -67,13 +75,13 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Update chapter labels and navigation carefully when adding chapters.
 - This `STORY_RULES.md` file is only the continuity reference. It does not contain chapters; all actual chapter content stays in `index.html`.
 
-## 9. UI and interaction rules
+## 10. UI and interaction rules
 - Keep a mobile-friendly chapter tab bar that links to every chapter section in the single `index.html`.
 - Add a new chapter tab whenever a chapter is added, and keep tab labels and section IDs synchronized.
 - UI effects should stay lightweight, readable, and performant on lower-end phones. Respect `prefers-reduced-motion`.
 - Keep chapter choice buttons and local saving functional. Do not break or overwrite existing saved-choice keys.
 
-## 10. Workflow before every update
+## 11. Workflow before every update
 1. Read this file and fetch the latest `index.html` from the repository before editing.
 2. Review existing chapters and status panels to avoid duplicates or continuity errors.
 3. Append the next chapter to the same `index.html`; preserve all previous chapters.
@@ -81,7 +89,7 @@ These rules govern every future chapter, update, and story decision. Read this f
 5. Commit the changes to the repository's `main` branch.
 6. Check the Vercel deployment and report honestly whether it is building or ready.
 
-## 11. Chapter quality checklist
+## 12. Chapter quality checklist
 - Does the chapter continue from the exact previous ending?
 - Are canon events and recruitment order respected?
 - Does Akuma's strength remain earned and consistent?
