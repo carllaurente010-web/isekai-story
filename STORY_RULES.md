@@ -93,6 +93,14 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Akuma remains independent, bounty ฿0, with the Daybreak secured at Syrup Village coast, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
 - New contacts: Kaya and Klahadore. Existing contacts remain Luffy, Zoro, Nami, Usopp, Usopp's three young friends, and the local fisherman. Supplies remain replacement rope, dry planks, and basic provisions.
 
+## 11. Current continuity at the end of Chapter 10
+- Before sunrise, Usopp reported hearing unfamiliar men discussing an approach toward the village at sunrise. He did not see enough to identify them or confirm their full plan.
+- Akuma listened to Usopp, advised him not to return to the woods alone, and watched the coast. He has no proof of the attackers' identities and has not uncovered the mansion's secret.
+- Luffy, Zoro, and Nami took Usopp's warning seriously. Several villagers dismissed it as another of Usopp's stories.
+- The threat remains unresolved. Continue the Syrup Village conflict with Usopp central to warning and protecting the village. Do not let Akuma identify or defeat the main antagonist ahead of the canon reveal.
+- Akuma remains independent, bounty ฿0, with the Daybreak secured at the coast, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki.
+- New development: Usopp has shared his warning with Akuma and Luffy's group. No new equipment, powers, or bounty.
+
 ## 10. Website and file structure — IMPORTANT
 - Keep the project separated into editable files. Do not put all chapters, styles, and scripts back into one large HTML file.
 - `index.html` is the small page shell. It loads the shared stylesheet and JavaScript app.
