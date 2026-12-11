@@ -8,7 +8,8 @@ const CHAPTERS = [
   { id: 5, title: "The Town That Held Its Breath", nav: "Orange Town", file: "chapters/chapter-05.html" },
   { id: 6, title: "The Boy Beneath the Straw Hat", nav: "First Meeting", file: "chapters/chapter-06.html" },
   { id: 7, title: "The Boy Who Told the Sea Lies", nav: "Syrup Village", file: "chapters/chapter-07.html" },
-  { id: 8, title: "The Captain Who Believed Every Story", nav: "The Meeting", file: "chapters/chapter-08.html" }
+  { id: 8, title: "The Captain Who Believed Every Story", nav: "The Meeting", file: "chapters/chapter-08.html" },
+  { id: 9, title: "The Mansion Behind the Quiet Garden", nav: "Kaya’s Mansion", file: "chapters/chapter-09.html" }
 ];
 
 async function loadChapters() {
