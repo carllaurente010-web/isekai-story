@@ -2,136 +2,121 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090a10">
-<title>One Piece: The Soundless Eclipse — Chapter 1</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08131d">
+<title>ONE PIECE: THE SECOND SUN — Chapter 1</title>
 <style>
-:root{color-scheme:dark;--bg:#090a10;--gold:#d7b56d;--muted:#a7adbd;--line:#30364a}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#1b2030 0,#090a10 58%);color:#f1f2f7;font:16px/1.72 Georgia,serif}
-header{position:relative;overflow:hidden;padding:58px 18px 42px;text-align:center;border-bottom:1px solid #57452d;background:radial-gradient(ellipse at 50% 0%,#46331f 0,#191724 38%,#080910 78%)}
-header:before{content:"";position:absolute;width:310px;height:310px;border:1px solid #d7b56d30;border-radius:50%;left:50%;top:-205px;transform:translateX(-50%);box-shadow:0 0 0 24px #d7b56d08,0 0 0 50px #d7b56d06}
-header>*{position:relative}
-header h1{text-shadow:0 5px 30px #000,0 0 24px #d7b56d35}
-header .subtitle{max-width:480px;margin:12px auto 0;letter-spacing:.04em}
-main{max-width:820px;margin:0 auto;padding:26px 16px 58px}
-.chapter-label{display:inline-block;padding:7px 11px;border:1px solid #8d7043;border-radius:999px;background:#d7b56d12}
-.kicker{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
-h1{font:800 clamp(25px,7vw,42px)/1.12 system-ui,sans-serif;margin:10px 0 8px;letter-spacing:-.04em}
-.subtitle{color:var(--muted);font:13px system-ui,sans-serif}
-main{max-width:820px;margin:0 auto;padding:22px 16px 50px}
-.chapter-label{color:var(--gold);font:700 12px system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin:4px 0 8px}
-h2{font:800 clamp(23px,6vw,32px)/1.2 system-ui,sans-serif;margin:0 0 22px}
-.story{padding:clamp(17px,4vw,30px);border:1px solid #ffffff12;border-radius:18px;background:linear-gradient(145deg,#151925ed,#0e111bed);box-shadow:0 18px 60px #0006}
-.story p{margin:0 0 18px}
-.story p:first-child{font-size:1.22em;color:#f5d99d;font-weight:bold}
-.story p:last-child{margin-bottom:0}
-.dialogue{margin:18px 0;padding:12px 15px;background:linear-gradient(110deg,#191e2c,#111520);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
-.dialogue strong{font:800 14px system-ui,sans-serif;color:var(--gold)}
-.dialogue em{color:#c0c6d4}
-.attack{margin:19px 0;padding:13px 15px;background:#11131d;border:1px solid #3b3445;border-radius:10px;color:#e8e4ef}
-.attack b{color:#e5c47c;font:800 14px system-ui,sans-serif}
-.attack em{display:block;margin-top:4px;color:#c6c9d4}
-.status{margin:28px 0;padding:20px;border:1px solid #78613c;border-radius:13px;background:linear-gradient(145deg,#1b1a20,#10131d)}
-.status h3{margin:0 0 13px;color:var(--gold);font:800 14px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.stat{padding:9px 10px;background:#ffffff08;border-radius:8px;min-width:0}
-.stat small{display:block;color:var(--muted);font:700 10px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em}
-.stat span{font:14px/1.4 system-ui,sans-serif;overflow-wrap:anywhere}
-.choices{margin-top:32px;padding:20px;background:#111521;border:1px solid var(--line);border-radius:14px}
-.choices h3{margin:0 0 8px;font:800 16px system-ui,sans-serif}
-.choices p{color:var(--muted);font:13px/1.5 system-ui,sans-serif}
-.choice{display:block;width:100%;margin:10px 0;padding:13px 14px;text-align:left;color:#f1f2f7;background:#1a2030;border:1px solid #353e55;border-radius:9px;font:14px/1.5 system-ui,sans-serif;cursor:pointer}
-.choice:focus,.choice:hover{border-color:var(--gold);background:#252a39}
-.choice.selected{border-color:var(--gold);background:#302a20}
-.custom{width:100%;min-height:78px;margin-top:10px;padding:12px;border-radius:9px;border:1px solid #353e55;background:#090d16;color:#fff;font:14px system-ui,sans-serif;resize:vertical}
-.save{width:100%;margin-top:10px;padding:13px;border:0;border-radius:9px;background:var(--gold);color:#17130c;font:800 14px system-ui,sans-serif;cursor:pointer}
-.note{margin-top:14px;color:#8d95a8;font:12px/1.5 system-ui,sans-serif;text-align:center}
-@media(max-width:480px){main{padding:18px 13px 38px}.stats{grid-template-columns:1fr}.story{font-size:16px}}
+:root{--bg:#08131d;--panel:#102231;--panel2:#142b3b;--gold:#f0c66e;--sea:#76c5d5;--text:#f2f4ed;--muted:#a8bac4;--line:#294556}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#25475a 0,#08131d 55%);color:var(--text);font:17px/1.8 Georgia,serif}
+header{padding:54px 18px 40px;text-align:center;border-bottom:1px solid #416174;background:linear-gradient(180deg,#183447aa,#08131d00)}
+.kicker{font:700 11px system-ui;letter-spacing:.28em;color:var(--sea);text-transform:uppercase}
+h1{font:900 clamp(29px,8vw,54px)/1.05 system-ui;letter-spacing:.04em;margin:13px 0;color:#fff;text-shadow:0 5px 30px #000}
+.subtitle{color:var(--muted);font:13px/1.6 system-ui;max-width:540px;margin:auto}
+.badge{display:inline-block;margin-top:22px;padding:7px 13px;border:1px solid #f0c66e88;border-radius:99px;color:var(--gold);font:700 10px system-ui;letter-spacing:.16em}
+main{max-width:800px;margin:auto;padding:25px 15px 55px}
+.topline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--sea);font:700 11px system-ui;letter-spacing:.15em;text-transform:uppercase}
+h2{font:800 clamp(24px,6vw,35px)/1.2 system-ui;margin:12px 0 22px}
+.story{padding:clamp(18px,4vw,32px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#122737f2,#0c1b28f5);box-shadow:0 18px 55px #0005}
+.story p{margin:0 0 18px}.story p:first-child{font-size:1.18em;color:#ffe3a4}.story p:last-child{margin-bottom:0}
+.dialogue{margin:17px 0;padding:11px 14px;border-left:3px solid var(--sea);background:#ffffff08;border-radius:0 10px 10px 0}
+.dialogue b{font:800 13px system-ui;color:var(--gold)}
+.callout{margin:20px 0;padding:14px;border:1px solid #8b7444;border-radius:11px;background:#f0c66e0b}
+.callout b{display:block;color:var(--gold);font:800 13px system-ui;letter-spacing:.08em}
+.callout span{display:block;color:#d9e3e5;font:14px/1.6 system-ui;margin-top:5px}
+.panel{margin-top:24px;padding:19px;border:1px solid var(--line);border-radius:15px;background:#0d1b28}
+.panel h3{margin:0 0 12px;color:var(--gold);font:800 13px system-ui;letter-spacing:.16em;text-transform:uppercase}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.stat{padding:10px;background:#ffffff08;border-radius:8px;min-width:0}
+.stat small{display:block;color:var(--muted);font:700 10px system-ui;letter-spacing:.1em;text-transform:uppercase}
+.stat strong{font:14px/1.5 system-ui;overflow-wrap:anywhere}
+.choices{margin-top:24px;padding:19px;border:1px solid #536577;border-radius:15px;background:#102231}
+.choices h3{margin:0;font:800 17px system-ui}.choices p{margin:5px 0 13px;color:var(--muted);font:13px/1.5 system-ui}
+button{font:14px/1.5 system-ui;cursor:pointer}.choice{display:block;width:100%;text-align:left;margin:9px 0;padding:12px 13px;border:1px solid #345164;border-radius:9px;background:#142c3b;color:var(--text)}
+.choice:hover,.choice.selected{border-color:var(--gold);background:#293343}
+textarea{width:100%;min-height:76px;padding:12px;border:1px solid #345164;border-radius:9px;background:#08131d;color:white;font:14px system-ui;resize:vertical}
+.save{width:100%;margin-top:10px;padding:13px;border:0;border-radius:9px;background:var(--gold);color:#1b1a16;font-weight:900}
+.note{margin-top:12px;text-align:center;color:var(--muted);font:12px/1.5 system-ui}
+.footer{margin:22px 0 0;text-align:center;color:#8095a1;font:11px/1.6 system-ui}
+@media(max-width:480px){body{font-size:16px}.stats{grid-template-columns:1fr}main{padding:20px 12px 40px}}
 </style>
 </head>
 <body>
-<header><div class="kicker">A New World fan adventure</div><h1>THE SOUNDLESS ECLIPSE</h1><div class="subtitle">A private, chapter-by-chapter pirate saga</div><div style="margin:22px auto 0;display:inline-block;padding:7px 14px;border:1px solid #d7b56d66;border-radius:999px;color:#e8cc91;font:700 10px system-ui,sans-serif;letter-spacing:.18em">THE SOUNDLESS ECLIPSE SAGA · VOL. 01</div></header>
+<header>
+<div class="kicker">A One Piece fan adventure</div>
+<h1>THE SECOND SUN</h1>
+<div class="subtitle">One sea. A thousand chapters. A new pirate's path running alongside the future Pirate King.</div>
+<div class="badge">EAST BLUE SAGA · THE BEGINNING</div>
+</header>
 <main>
-<div class="chapter-label">Chapter 001 · New World</div>
-<h2>The Sea That Stole Its Own Thunder</h2>
+<div class="topline"><span>Chapter 001</span><span>East Blue · Dawn Island</span></div>
+<h2>The Boy Who Had No Flag</h2>
 <article class="story">
-<p>The ship was falling apart.</p>
-<p>Not sinking. Not yet. The <em>Nightfall</em> was being dragged sideways through a wall of seawater, its black sails snapping like torn flags while a storm twisted the horizon into a spinning scar. Cannons flashed from the enemy vessel behind them. The next volley was already in the air.</p>
-<p>Akuma stood at the bow with one hand resting on the blackened sheath of his nodachi. Rain struck his coat, then slid away into droplets of dark liquid before touching the deck.</p>
-<p>Below him, the crew fought to keep the ship straight. A mast groaned. A cannonball tore through the rail. The New World had welcomed them with absolutely no manners.</p>
-<div class="dialogue"><strong>[Rook]:</strong> "CAPTAIN! Three more shots! We can't outrun that ironclad!" <em>(He clung to the rigging as the deck tilted.)</em></div>
-<div class="dialogue"><strong>[Mira]:</strong> "And there's something under us! It's following the ship!" <em>(Her eyes stayed fixed on the black water.)</em></div>
-<p>Akuma looked past the enemy ship. Beneath the waves, a huge shape moved against the current. It was too broad to be a Sea King and too deliberate to be a drifting reef.</p>
-<p>Then a voice rolled across the storm.</p>
-<div class="dialogue"><strong>[Ironclad Captain Veyr]:</strong> "SOUNDLESS ECLIPSE! Hand over the chart you stole from G-14, and I'll let your little ship become a wreck instead of a grave!" <em>(He stood on the ironclad's forward deck, one arm transformed by Armament Haki.)</em></div>
-<p>Akuma's gaze lowered to the folded chart inside his coat. It was not a treasure map. It was a route marked with islands that had vanished from every official logbook, including one location circled in red: <strong>Bellwether Island</strong>.</p>
-<p>He had crossed half the New World to find it. He was not giving it up to a man who shouted over his own cannons.</p>
-<div class="dialogue"><strong>[Akuma]:</strong> "You talk too much." <em>(His thumb nudged the sword guard.)</em></div>
-<p>The first cannonball reached the bow.</p>
-<div class="attack"><b>🌑 ABYSSAL MIRROR: INK VORTEX!</b><em>WHOOOM—! A spiral of dense black ink unfurled before the ship. The cannonball vanished into its rotating surface. The impact's force rippled through the vortex, swallowed and stored instead of breaking the bow.</em></div>
-<p>The second and third shots disappeared into the same dark whirl. The vortex grew brighter at its edges—not with light, but with the faint silver outline of energy trapped inside it.</p>
-<div class="dialogue"><strong>[Rook]:</strong> "That's our captain! He just ate the whole volley!"</div>
-<div class="dialogue"><strong>[Akuma]:</strong> "Not eaten. Borrowed." <em>(He turned his wrist.)</em></div>
-<p>He released the stored force into the sea. A broad pressure wave shoved the <em>Nightfall</em> clear of the whirlpool's pull. The crew stumbled, but the ship steadied.</p>
-<p>Veyr's ironclad surged closer. Its captain leapt from the bow, crossing the gap with a Haki-coated fist raised high.</p>
-<div class="dialogue"><strong>[Veyr]:</strong> "Then borrow THIS!"</div>
-<p>Akuma's Observation Haki caught the attack before Veyr's shoulder even turned. The world narrowed to a heartbeat, a shifting shadow, and the exact point where the fist would land.</p>
-<p>Akuma stepped into the dark patch cast by the broken mast.</p>
-<div class="attack"><b>🌑 VOID-STEP: SOUNDLESS ECLIPSE!</b><em>SHK—! The captain vanished without a footstep. A razor-thin crescent of Abyssal Ink appeared across the rain behind Veyr. The slash arrived a breath after Akuma reappeared at the enemy's flank.</em></div>
-<p>Veyr twisted. Armament Haki covered his side just in time. The delayed slash cracked his guard and sent him skidding across the deck, but it did not cut through.</p>
-<p>Akuma's eyes sharpened. Stronger than the bounty posters suggested.</p>
-<div class="dialogue"><strong>[Veyr]:</strong> "You think that trick makes you untouchable?" <em>(He dragged himself upright, grinning through the rain.)</em> "I've been hunting monsters since before you had a flag."</div>
-<p>Veyr slammed both fists into the iron deck. The entire vessel buckled. A shockwave burst outward, splitting planks and throwing the nearest sailors off their feet.</p>
-<p>Akuma planted his nodachi into the deck. Abyssal Ink spread from the blade in five branching streams. Each stream rose, thickened, and shaped itself into a long serpent with a fanged head. Their bodies coiled around the mast, the rail, and the ironclad's forward guns.</p>
-<div class="attack"><b>🌑 SHADOW FORGE: HYDRA'S REQUIEM!</b><em>KRAAAASH! Five massive ink serpents surged upward. Their jaws clamped around the enemy cannons while their coils pinned the ironclad's deck in place.</em></div>
-<div class="dialogue"><strong>[Mira]:</strong> "Captain! The thing beneath us!"</div>
-<p>The sea split open.</p>
-<p>A colossal creature rose between the ships, its back covered in pale stone plates. A circular mark glowed beneath its throat: the same symbol printed beside Bellwether Island on Akuma's stolen chart.</p>
-<p>The creature did not attack. It stared at Akuma.</p>
-<p>For one strange moment, the storm seemed to hesitate.</p>
-<div class="dialogue"><strong>[Veyr]:</strong> "No... That's impossible. The island's guardian was supposed to be dead!"</div>
-<p>Veyr's fear lasted only a second. Then his fist hardened with Armament Haki and he charged again, aiming straight for Akuma's chest.</p>
-<p>Akuma felt something answer inside him. His Conqueror's Haki pressed against the storm, not as a wild explosion, but as a gathering weight. The rain around him hung in the air. The ink serpents lifted their heads.</p>
-<p>He could end the clash now—but the creature below was watching, and the chart in his coat had begun to grow warm.</p>
-<div class="dialogue"><strong>[Akuma]:</strong> "Then witness the dark between the waves."</div>
-<div class="attack"><b>🌑 KING'S ECLIPSE: ZERO-LIGHT JUDGEMENT!</b><em>DOOOOOOM—! Conqueror's Haki surged through the deck as Akuma drew his nodachi. A horizontal line of Abyssal Ink crossed the storm. Light dimmed. Sound vanished. The slash split the clouds above the ironclad, opening a vast seam across the sky.</em></div>
-<p>When sound returned, Veyr was on one knee. His Haki guard had broken. The ironclad's forward guns were severed from their mounts, and the five ink serpents dissolved into dark rain.</p>
-<p>Akuma lowered his sword. The attack had cost him more than he expected. His fingers trembled once before he closed them around the hilt.</p>
-<p>Then the creature beneath the ships spoke—not with a voice, but with a message that appeared inside every mind aboard both vessels.</p>
-<div class="dialogue"><strong>[Unknown Voice]:</strong> "THE KEY HAS RETURNED. THE FIRST BELL WILL RING AT LOW TIDE."</div>
-<p>The chart burned cold against Akuma's chest. A second red circle appeared on its surface, drawing itself around the very sea they were sailing through.</p>
-<p>Far beyond the storm, a bell rang once.</p>
-<p>Every compass on both ships spun toward the same point. And from beneath the waves, something enormous began to rise.</p>
-<p><strong>Akuma had won the battle. The sea had just started the real one.</strong></p>
+<p>The morning the age of pirates changed, the sea looked perfectly ordinary.</p>
+<p>Sunlight rolled over the coast of Dawn Island. Fishing boats drifted toward the village, gulls circled above the rooftops, and the wind carried the smell of salt and freshly baked bread. In the harbor, a small boat bumped against the wooden pier.</p>
+<p>Akuma stepped onto the dock with one travel bag, a weather-worn sword at his hip, and no crew waiting for him.</p>
+<p>He had a destination, but not a plan. That was the problem with chasing a dream across the sea: the ocean never bothered to explain what came next.</p>
+<div class="dialogue"><b>[Fisherman]:</b> "You came alone? That's a rough way to start a voyage."</div>
+<div class="dialogue"><b>[Akuma]:</b> "I'm not looking for an easy one."</div>
+<p>The fisherman glanced at the sword. "Pirate?"</p>
+<p>Akuma looked out at the blue horizon. Somewhere beyond it were islands he had never seen, people he had never met, and a world far bigger than the little port where he had grown up.</p>
+<div class="dialogue"><b>[Akuma]:</b> "Not yet."</div>
+<p>He had heard the stories. A red-haired pirate who laughed in the face of danger. A boy from a quiet village who had declared he would become King of the Pirates. Marines who called the seas dangerous, pirates who called them freedom, and ordinary people caught between those two promises.</p>
+<p>Akuma did not want to become famous just for having a high bounty. He wanted to sail far enough to decide for himself what freedom meant.</p>
+<p>A commotion broke out near the market. A pair of dockside thieves had cornered a young courier and taken the small pouch he was carrying. The villagers watched from a distance. No one wanted trouble before breakfast.</p>
+<p>Akuma sighed, set down his bag, and walked over.</p>
+<div class="dialogue"><b>[Thief]:</b> "Keep moving. This doesn't concern you."</div>
+<div class="dialogue"><b>[Akuma]:</b> "Then give it back and it won't."</div>
+<p>The taller thief reached for Akuma's sword. Akuma moved first, but not with the impossible speed of a famous warrior. It was a simple step, a turn of the shoulder, and a firm strike with the flat of his sheathed blade. The thief stumbled into a stack of empty crates. His partner dropped the pouch and ran.</p>
+<p>The courier retrieved it with shaking hands.</p>
+<div class="dialogue"><b>[Courier]:</b> "Thank you! What's your name?"</div>
+<div class="dialogue"><b>[Akuma]:</b> "Akuma."</div>
+<p>"Are you a Marine?"</p>
+<p>Akuma picked up his bag. "No."</p>
+<p>"A pirate, then?"</p>
+<p>He paused. "I'm still deciding."</p>
+<p>From the harbor came the sound of a small boat being pushed into the water. A cheerful voice carried across the docks, loud enough to make several people turn.</p>
+<div class="dialogue"><b>[Unknown Boy]:</b> "I'm gonna be King of the Pirates!"</div>
+<p>Akuma looked toward the voice. A young man in a straw hat stood at the edge of the pier, grinning as if the whole ocean had just challenged him to a race. He was preparing to leave, with no grand fleet and no impressive ship—just a tiny boat and a dream that sounded too big for the harbor.</p>
+<p>The boy waved at someone on shore, then pushed away from the dock.</p>
+<p>Akuma watched the little boat drift into the sunlight.</p>
+<p>He did not know the boy's name. He did not know that their paths would cross again, or that the people they would meet along the way would change the course of the sea.</p>
+<p>But he recognized the look in the boy's eyes.</p>
+<p>It was the look of someone who had already chosen his horizon.</p>
+<p>Akuma turned toward the shipyard. If he was going to sail, he needed a vessel, supplies, and a reason worth risking his life for. He had no bounty, no crew, and no reputation. For now, he was just another nobody in the East Blue.</p>
+<p>And that was where his story would begin.</p>
+<div class="callout"><b>ELSEWHERE IN THE EAST BLUE</b><span>A straw-hatted boy's first voyage has begun. His crew will be built one person at a time, through the choices and bonds that define their journey. No one is waiting fully assembled at the finish line.</span></div>
+<p><strong>Two small boats left the same sea. Only one of them knew where it was going.</strong></p>
 </article>
-<section class="status"><h3>Captain Status · End of Chapter 001</h3><div class="stats">
-<div class="stat"><small>Name</small><span>Akuma</span></div><div class="stat"><small>Epithet</small><span>The Soundless Eclipse</span></div>
-<div class="stat"><small>Bounty</small><span>฿ 486,000,000</span></div><div class="stat"><small>Devil Fruit</small><span>Kuro-Kuro no Mi · Special Paramecia</span></div>
-<div class="stat"><small>Fruit Mastery</small><span>Advanced · Abyssal shaping / force absorption</span></div><div class="stat"><small>Observation Haki</small><span>Advanced · Future-sense flashes</span></div>
-<div class="stat"><small>Armament Haki</small><span>Advanced · Blade and body coating</span></div><div class="stat"><small>Conqueror's Haki</small><span>Awakened · Unstable sky-splitting burst</span></div>
-<div class="stat"><small>Weapon / Style</small><span>Blackened Nodachi · Void-Step Draw Style</span></div><div class="stat"><small>Crew / Allies</small><span>Rook · Mira · Nightfall crew</span></div>
-</div></section>
-<section class="choices"><h3>What does Akuma do?</h3><p>Choose the next chapter's direction. Your choice is saved on this device.</p>
-<button class="choice" data-choice="1">1. Order Mira to decode the chart while Akuma investigates the creature beneath the sea.</button>
-<button class="choice" data-choice="2">2. Capture Veyr and interrogate him about Bellwether Island and the first bell.</button>
-<button class="choice" data-choice="3">3. Take the Nightfall straight toward the rising structure before the tide changes.</button>
-<textarea class="custom" id="customAction" placeholder="Or write your own action for Akuma..."></textarea>
+<section class="panel">
+<h3>Akuma · Starting Status</h3>
+<div class="stats">
+<div class="stat"><small>Name</small><strong>Akuma</strong></div>
+<div class="stat"><small>Epithet</small><strong>None</strong></div>
+<div class="stat"><small>Bounty</small><strong>฿ 0 · Not wanted</strong></div>
+<div class="stat"><small>Affiliation</small><strong>Independent</strong></div>
+<div class="stat"><small>Role</small><strong>Wandering swordsman</strong></div>
+<div class="stat"><small>Weapon</small><strong>Blackened nodachi</strong></div>
+<div class="stat"><small>Devil Fruit</small><strong>Not revealed</strong></div>
+<div class="stat"><small>Haki</small><strong>Not yet awakened</strong></div>
+</div>
+</section>
+<section class="choices">
+<h3>What should Akuma do next?</h3>
+<p>Your decision shapes his route. Luffy's canon recruitment journey will still happen naturally, one crewmate at a time.</p>
+<button class="choice" data-choice="1">1. Find work at the shipyard and earn enough money to repair a small sailing boat.</button>
+<button class="choice" data-choice="2">2. Visit the local tavern and listen for news about pirates, Marines, and the nearest islands.</button>
+<button class="choice" data-choice="3">3. Follow the courier's advice and travel to the next harbor, where a Marine base has been causing trouble.</button>
+<textarea id="customAction" placeholder="Or write your own action for Akuma..."></textarea>
 <button class="save" id="saveChoice">Save choice for Chapter 2</button>
-<div class="note" id="saveNote" aria-live="polite">Your saved choice stays in this browser. To continue, tell ChatGPT “Continue Chapter 2” and include your choice.</div></section>
+<div class="note" id="saveNote" aria-live="polite">Saved on this device only. When you continue, paste your choice into ChatGPT.</div>
+</section>
+<div class="footer">A long-form fan adventure · Chapters are added in order · Akuma's bounty and abilities will grow through the story</div>
 </main>
 <script>
-const buttons=[...document.querySelectorAll('.choice')];
-let selected=localStorage.getItem('soundlessEclipseChoice')||'';
-buttons.forEach(b=>{if(b.dataset.choice===selected)b.classList.add('selected');b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('selected'));b.classList.add('selected');selected=b.dataset.choice;document.getElementById('customAction').value='';});});
-const custom=document.getElementById('customAction');
-custom.addEventListener('input',()=>{if(custom.value.trim()){buttons.forEach(x=>x.classList.remove('selected'));selected='custom';}});
-document.getElementById('saveChoice').addEventListener('click',()=>{
- const action=selected==='custom'?custom.value.trim():buttons.find(b=>b.dataset.choice===selected)?.textContent.trim();
- if(!action){document.getElementById('saveNote').textContent='Choose an option or write a custom action first.';return;}
- localStorage.setItem('soundlessEclipseChoice',action);
- document.getElementById('saveNote').textContent='Saved: '+action+' — Tell ChatGPT “Continue Chapter 2” and paste this choice.';
-});
+const buttons=[...document.querySelectorAll('.choice')];let selected='';
+buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('selected'));b.classList.add('selected');selected=b.dataset.choice;document.getElementById('customAction').value='';}));
+const custom=document.getElementById('customAction');custom.addEventListener('input',()=>{if(custom.value.trim()){buttons.forEach(x=>x.classList.remove('selected'));selected='custom';}});
+document.getElementById('saveChoice').addEventListener('click',()=>{const action=selected==='custom'?custom.value.trim():buttons.find(b=>b.dataset.choice===selected)?.textContent.trim();const note=document.getElementById('saveNote');if(!action){note.textContent='Choose an option or write your own action first.';return;}localStorage.setItem('secondSunChapter2Choice',action);note.textContent='Saved: '+action+' — paste this into ChatGPT when you continue Chapter 2.';});
 </script>
 </body>
 </html>
