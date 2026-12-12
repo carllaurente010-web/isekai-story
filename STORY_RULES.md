@@ -133,3 +133,22 @@ These rules govern every future chapter, update, and story decision. Read this f
 - Are travel, time, possessions, bounty, and relationships consistent?
 - Does the chapter move the story forward without rushing?
 - Is chapter content stored in its own fragment under `chapters/` and registered in `js/app.js`?
+
+
+## 14. Current continuity at the end of Chapter 11
+- The morning after Usopp's warning, villagers initially dismissed his report, but Luffy openly believed him and Nami helped direct residents away from the waterfront.
+- Zoro found recent tracks near the woods but did not identify the people who made them.
+- Usopp and his three young friends helped move children away from the coast. Usopp stayed involved despite being frightened and doubted.
+- Akuma guarded the lower path between the beach and village. He did not take over Usopp's warning or leadership, and he did not uncover the mansion's secret.
+- Klahadore appeared near the village road and asked Usopp to stop alarming the residents. Akuma found the exchange unsettling but has no proof against him.
+- A horn sounded beyond the rocks and an unidentified shape appeared offshore. The approaching group has not been identified; continue the Syrup Village conflict at the correct pace.
+- Akuma remains independent, bounty ฿0, with the Daybreak secured at the Syrup Village coast, blackened nodachi, basic swordsmanship, and no confirmed Devil Fruit or Haki. No new equipment or powers.
+- Preserve Usopp's central role in protecting the village and the canon reveal and conflict. Luffy and Zoro remain central to the main combat. Nami is not yet a fully committed Straw Hat.
+
+## 15. Reading progress and single-chapter reader
+- Display only one chapter fragment at a time. Selecting a chapter replaces the current chapter instead of appending more chapters to a long scrolling page.
+- Save the current chapter in localStorage under `secondSunLastReadChapter`.
+- Save the user's scroll position per chapter in `secondSunReadingPositions`, and offer a Continue reading button that restores the last opened chapter and position.
+- Reading progress is local to the current browser/device. It does not automatically sync between devices or browsers.
+- Preserve the existing Chapter 2 and Chapter 4 choice keys: `secondSunChapter2Choice` and `secondSunChapter4Choice`.
+- Keep the reader responsive and lightweight for mobile devices.
