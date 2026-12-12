@@ -1,5 +1,5 @@
 // ONE PIECE: THE SECOND SUN
-// Add future chapters by adding a file to this list and a matching navigation label.
+// One chapter is shown at a time. Reading position is saved on this device.
 const CHAPTERS = [
   { id: 1, title: "The Boy Who Had No Flag", nav: "Beginning", file: "chapters/chapter-01.html" },
   { id: 2, title: "A Boat, a Promise, and a Marine's Warning", nav: "Daybreak", file: "chapters/chapter-02.html" },
@@ -9,25 +9,76 @@ const CHAPTERS = [
   { id: 6, title: "The Boy Beneath the Straw Hat", nav: "First Meeting", file: "chapters/chapter-06.html" },
   { id: 7, title: "The Boy Who Told the Sea Lies", nav: "Syrup Village", file: "chapters/chapter-07.html" },
   { id: 8, title: "The Captain Who Believed Every Story", nav: "The Meeting", file: "chapters/chapter-08.html" },
-  { id: 9, title: "The Mansion Behind the Quiet Garden", nav: "Kaya’s Mansion", file: "chapters/chapter-09.html" },
-  { id: 10, title: "The Warning Nobody Wanted", nav: "The Warning", file: "chapters/chapter-10.html" }
+  { id: 9, title: "The Mansion Behind the Quiet Garden", nav: "Kaya's Mansion", file: "chapters/chapter-09.html" },
+  { id: 10, title: "The Warning Nobody Wanted", nav: "The Warning", file: "chapters/chapter-10.html" },
+  { id: 11, title: "The Shoreline That Would Not Stay Quiet", nav: "The Shoreline", file: "chapters/chapter-11.html" }
 ];
 
-async function loadChapters() {
-  const nav = document.getElementById("chapter-tabs");
-  const content = document.getElementById("chapter-content");
-  nav.innerHTML = CHAPTERS.map(chapter =>
-    `<a href="#chapter-${chapter.id}">${String(chapter.id).padStart(2,"0")} <span>${chapter.nav}</span></a>`
-  ).join("");
+const LAST_CHAPTER_KEY = "secondSunLastReadChapter";
+const PROGRESS_KEY = "secondSunReadingPositions";
+let activeChapter = 1;
+let saveScrollTimer;
 
+function getSavedChapter() {
+  const saved = Number(localStorage.getItem(LAST_CHAPTER_KEY));
+  return CHAPTERS.some(chapter => chapter.id === saved) ? saved : 1;
+}
+
+function getPositions() {
+  try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}"); }
+  catch { return {}; }
+}
+
+function saveReadingPosition() {
+  if (!activeChapter) return;
+  const positions = getPositions();
+  positions[activeChapter] = Math.max(0, window.scrollY);
+  localStorage.setItem(PROGRESS_KEY, JSON.stringify(positions));
+}
+
+function renderNavigation() {
+  const nav = document.getElementById("chapter-tabs");
+  nav.innerHTML = CHAPTERS.map(chapter =>
+    `<button type="button" data-chapter="${chapter.id}" aria-label="Open chapter ${chapter.id}: ${chapter.title}">
+      <small>${String(chapter.id).padStart(2, "0")}</small><span>${chapter.nav}</span>
+    </button>`
+  ).join("");
+  nav.querySelectorAll("button").forEach(button => button.addEventListener("click", () => {
+    openChapter(Number(button.dataset.chapter), { restorePosition: false });
+  }));
+}
+
+function updateNavigation() {
+  document.querySelectorAll(".chapter-tabs button").forEach(button => {
+    const active = Number(button.dataset.chapter) === activeChapter;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-current", active ? "page" : "false");
+  });
+  const current = CHAPTERS.find(chapter => chapter.id === activeChapter);
+  document.getElementById("reading-label").textContent = current
+    ? `READING CHAPTER ${String(current.id).padStart(2, "0")} · ${current.title}`
+    : "YOUR READING PROGRESS";
+}
+
+async function openChapter(id, options = {}) {
+  const chapter = CHAPTERS.find(item => item.id === id);
+  if (!chapter) return;
+  if (activeChapter) saveReadingPosition();
+  activeChapter = id;
+  localStorage.setItem(LAST_CHAPTER_KEY, String(id));
+  updateNavigation();
+
+  const content = document.getElementById("chapter-content");
+  content.innerHTML = '<div class="loading">Opening your chapter...</div>';
   try {
-    const results = await Promise.all(CHAPTERS.map(async chapter => {
-      const response = await fetch(chapter.file);
-      if (!response.ok) throw new Error(`Could not load ${chapter.file} (${response.status})`);
-      return response.text();
-    }));
-    content.innerHTML = results.join("\n");
+    const response = await fetch(chapter.file);
+    if (!response.ok) throw new Error(`Could not load ${chapter.file} (${response.status})`);
+    content.innerHTML = await response.text();
     initializeChapterFeatures();
+    const positions = getPositions();
+    const targetY = options.restorePosition ? Number(positions[id] || 0) : 0;
+    requestAnimationFrame(() => window.scrollTo({ top: targetY, behavior: "auto" }));
+    document.getElementById("resume-reading").textContent = "Continue reading";
   } catch (error) {
     content.innerHTML = '<section class="panel load-error"><h3>Story could not load</h3><p></p><p>Refresh the page or check that the chapter files are present.</p></section>';
     content.querySelector(".load-error p").textContent = error.message;
@@ -35,20 +86,7 @@ async function loadChapters() {
 }
 
 function initializeChapterFeatures() {
-  const tabs = [...document.querySelectorAll(".chapter-tabs a")];
-  const targets = tabs.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          tabs.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
-        }
-      });
-    }, { rootMargin: "-18% 0px -68% 0px", threshold: 0 });
-    targets.forEach(target => observer.observe(target));
-  }
-
-  // Chapter 2 saved choice. Keep the original localStorage key for compatibility.
+  // Chapter 2 choice. Preserve the original key for compatibility.
   const choiceButtons = [...document.querySelectorAll(".choice")];
   const custom = document.getElementById("customAction");
   const save = document.getElementById("saveChoice");
@@ -75,7 +113,7 @@ function initializeChapterFeatures() {
     });
   }
 
-  // Chapter 4 saved choice. Keep the original localStorage key for compatibility.
+  // Chapter 4 choice. Preserve the original key for compatibility.
   const options4 = [...document.querySelectorAll("[data-ch4]")];
   const custom4 = document.getElementById("customAction4");
   const save4 = document.getElementById("saveChoice4");
@@ -103,4 +141,14 @@ function initializeChapterFeatures() {
   }
 }
 
-loadChapters();
+document.addEventListener("scroll", () => {
+  clearTimeout(saveScrollTimer);
+  saveScrollTimer = setTimeout(saveReadingPosition, 180);
+}, { passive: true });
+
+document.getElementById("resume-reading").addEventListener("click", () => {
+  openChapter(getSavedChapter(), { restorePosition: true });
+});
+
+renderNavigation();
+openChapter(getSavedChapter(), { restorePosition: true });
